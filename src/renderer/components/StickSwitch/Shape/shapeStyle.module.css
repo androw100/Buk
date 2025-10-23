@@ -1,0 +1,73 @@
+.base {
+  display: flex;
+  background: gray;
+  width: 30px;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  border-top-left-radius: 30%;
+  border-top-right-radius: 30%;
+  border-bottom-left-radius: 30%;
+  border-bottom-right-radius: 30%;
+}
+.path {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 90%;
+  width: 60%;
+  background: black;
+  border-top-left-radius: 30%;
+  border-top-right-radius: 30%;
+  border-bottom-left-radius: 30%;
+  border-bottom-right-radius: 30%;
+  transition: all 0.3 ease-in;
+}
+
+.toggle-top .toggle {
+  top: 0;
+}
+
+.toggle-center .toggle {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.toggle-bottom .toggle {
+  top: 100%;
+  transform: translateY(-100%);
+}
+
+.toggle {
+  position: absolute;
+  background: silver;
+  border-radius: 100%;
+  transition: all 0.3s ease-in;
+}
+
+.top {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 40%;
+  background: transparent;
+  cursor: pointer;
+}
+.center {
+  background: transparent;
+  position: absolute;
+  width: 100%;
+  height: 20%;
+  top: 50%;
+  transform: translate(0, -50%);
+  cursor: pointer;
+}
+.bottom {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 40%;
+  background: transparent;
+  cursor: pointer;
+}

@@ -1,0 +1,90 @@
+.knob-container {
+  position: relative;
+}
+
+.option-button {
+  position: absolute;
+  width: calc(var(--container-width) * 0.3);
+  text-align: center;
+  padding: calc(var(--container-height) * 0.03);
+  border-radius: calc(var(--container-width) * 0.03);
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  color: white;
+}
+
+.knob-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+}
+
+.knob {
+  width: calc(var(--container-width) * 0.375);
+  height: calc(var(--container-height) * 0.375);
+  position: relative;
+  transition: transform 0.3s;
+}
+
+.water-drop {
+  width: 100%;
+  height: 100%;
+  background-color: wheat;
+  border-radius: 50% 50% 50% 50% / 60% 60% 30% 30%;
+  box-shadow:
+    0 calc(var(--container-width) * 0.015) calc(var(--container-width) * 0.023)
+      rgba(0, 0, 0, 0.1),
+    inset 0 calc(var(--container-width) * -0.03)
+      calc(var(--container-width) * 0.06) rgba(255, 255, 255, 0.1),
+    inset 0 calc(var(--container-width) * 0.03)
+      calc(var(--container-width) * 0.06) rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.water-drop::after {
+  content: '';
+  position: absolute;
+  top: 15%;
+  left: 25%;
+  width: calc(var(--container-width) * 0.078);
+  height: calc(var(--container-height) * 0.039);
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  transform: rotate(-35deg);
+}
+
+.indicator {
+  width: calc(var(--container-width) * 0.015);
+  height: calc(var(--container-height) * 0.164);
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.9),
+    rgba(0, 0, 0, 0.5)
+  );
+  border-radius: calc(var(--container-width) * 0.015);
+  transform: translateY(calc(var(--container-height) * -0.015));
+}
+
+.selected-display {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  font-size: calc(var(--container-width) * 0.05);
+}
+
+.selected-text {
+  font-weight: 500;
+  margin: 0;
+}
+
+.text {
+  text-align: center;
+  font-size: 10px;
+}

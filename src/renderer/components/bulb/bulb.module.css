@@ -1,0 +1,16 @@
+.base {
+  background-color: silver;
+  border-radius: 100%;
+  display: inline-block;
+  position: relative;
+
+  box-shadow: 1px 1px 5px 1px rgba(0, 0, 0, 0.75);
+}
+
+.bulb {
+  position: absolute;
+  top: 49%;
+  left: 51%;
+  transform: translate(-50%, -50%);
+  border-radius: 100%;
+}

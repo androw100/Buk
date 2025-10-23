@@ -1,0 +1,144 @@
+.main {
+  width: 581px;
+  height: 798px;
+  background-color: #a6a6a6;
+  overflow: hidden;
+  position: relative;
+  background-repeat: no-repeat;
+}
+
+.items {
+  top: var(--p1-top);
+  left: var(--p1-left);
+
+  width: calc(var(--p2-left) - var(--p1-left));
+  height: calc(var(--p2-top) - var(--p1-top));
+
+  position: absolute;
+}
+
+.items:nth-child(1) {
+  --p1-left: 26px;
+  --p1-top: 161px;
+
+  --p2-left: 112px;
+  --p2-top: 436px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.items:nth-child(2) {
+  --p1-left: 15px;
+  --p1-top: 42px;
+
+  --p2-left: 116px;
+  --p2-top: 146px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.items:nth-child(3) {
+  --p1-left: 25px;
+  --p1-top: 642px;
+
+  --p2-left: 109px;
+  --p2-top: 717px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.items:nth-child(4) {
+  --p1-left: 460px;
+  --p1-top: 37px;
+
+  --p2-left: 570px;
+  --p2-top: 453px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.items:nth-child(5) {
+  --p1-left: 469px;
+  --p1-top: 641px;
+
+  --p2-left: 554px;
+  --p2-top: 716px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.items:nth-child(6) {
+  --p1-left: 232px;
+  --p1-top: 68px;
+
+  --p2-left: 405px;
+  --p2-top: 240px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  gap: 3px;
+
+  .row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    gap: 3px;
+
+    .col {
+      display: grid;
+      place-items: center;
+      border: 3px solid black;
+    }
+  }
+}
+
+.items:nth-child(7) {
+  --p1-left: 232px;
+  --p1-top: 246px;
+
+  --p2-left: 405px;
+  --p2-top: 622px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  gap: 3px;
+
+  .row {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    gap: 3px;
+  }
+  .col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid black;
+    gap: 3px;
+    height: 100%;
+    width: 100%;
+  }
+}

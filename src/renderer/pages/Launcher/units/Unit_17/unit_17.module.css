@@ -1,0 +1,81 @@
+.main {
+  width: 581px;
+  height: 277px;
+
+  background-size: cover;
+  position: relative;
+}
+
+.items {
+  width: calc(var(--p2-left) - var(--p1-left));
+  height: calc(var(--p2-top) - var(--p1-top));
+
+  position: absolute;
+  display: flex;
+}
+
+.items:nth-child(1) {
+  --p1-left: 3px;
+  --p1-top: 88px;
+
+  --p2-left: 165px;
+  --p2-top: 221px;
+
+  top: var(--p1-top);
+  left: var(--p1-left);
+
+  border: 3px solid black;
+  border-top-right-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.items:nth-child(2) {
+  --p1-left: 3px;
+  --p1-top: 88px;
+
+  --p2-left: 165px;
+  --p2-top: 221px;
+
+  top: var(--p1-top);
+  right: var(--p1-left);
+
+  border: 3px solid black;
+  border-top-left-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.items:nth-child(3) {
+  --p1-left: 221px;
+  --p1-top: 85px;
+
+  --p2-left: 357px;
+  --p2-top: 140px;
+
+  top: var(--p1-top);
+  left: var(--p1-left);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.items:nth-child(4) {
+  --p1-left: 183px;
+  --p1-top: 162px;
+
+  --p2-left: 399px;
+  --p2-top: 203px;
+
+  top: var(--p1-top);
+  left: var(--p1-left);
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}

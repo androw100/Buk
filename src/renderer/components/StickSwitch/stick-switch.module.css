@@ -1,0 +1,42 @@
+.container {
+  position: relative;
+}
+
+.stickContainer {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 100%;
+  background-color: silver;
+  box-shadow: 1px 1px 5px 1px rgba(0, 0, 0, 0.75);
+}
+
+.base {
+  background: black;
+  /* border: 5px solid silver; */
+  border-radius: 100%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+
+.stick {
+  top: 50%;
+  left: 50%;
+
+  background-color: silver;
+
+  position: absolute;
+
+  transform-origin: bottom center;
+
+  background: #000000;
+  background: linear-gradient(0deg, #000000 0%, silver 80%);
+
+  transition: none !important;
+
+  box-shadow: 1px 1px 5px 1px rgba(0, 0, 0, 0.75);
+}

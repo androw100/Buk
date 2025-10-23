@@ -1,0 +1,250 @@
+.main {
+  background-color: white;
+
+  position: relative;
+  img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 0;
+  }
+}
+
+.items {
+  z-index: 1;
+}
+
+.items:nth-child(1) {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  top: 17px;
+  left: 30px;
+  height: 80px;
+  width: 188px;
+
+  .row {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 4px;
+
+    * {
+      flex: 1;
+    }
+  }
+}
+
+.items:nth-child(2) {
+  position: absolute;
+  top: 30px;
+  left: 230px;
+  height: 40px;
+  width: 211px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.items:nth-child(3) {
+  position: absolute;
+  top: 30px;
+  left: 436px;
+  height: 40px;
+  width: 244px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.items:nth-child(4) {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  top: 17px;
+  left: 679px;
+  height: 70px;
+  width: 185px;
+
+  .row {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 4px;
+
+    * {
+      flex: 1;
+    }
+  }
+}
+
+.items:nth-child(5) {
+  position: absolute;
+  top: 114px;
+  left: 24px;
+  height: 58px;
+  width: 60px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.items:nth-child(6) {
+  position: absolute;
+  top: 186px;
+  left: 17px;
+  height: 102px;
+  width: 70px;
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  align-items: center;
+
+  .title {
+    font-size: 14px;
+    font-weight: 900;
+  }
+}
+
+.items:nth-child(7) {
+  position: absolute;
+  top: 122px;
+  left: 132px;
+  height: 32px;
+  width: 678px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.items:nth-child(8) {
+  position: absolute;
+  top: 181px;
+  left: 105px;
+  height: 40px;
+  width: 65px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.items:nth-child(9) {
+  position: absolute;
+  top: 182px;
+  left: 185px;
+  height: 40px;
+  width: 65px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.items:nth-child(10) {
+  position: absolute;
+  top: 198px;
+  left: 270px;
+  height: 13px;
+  width: 394px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.items:nth-child(11) {
+  position: absolute;
+  top: 254px;
+  left: 111px;
+  height: 30px;
+  width: 108px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.items:nth-child(12) {
+  position: absolute;
+  top: 240px;
+  left: 227px;
+  height: 40px;
+  width: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.items:nth-child(13) {
+  position: absolute;
+  top: 239px;
+  left: 335px;
+  height: 40px;
+  width: 102px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.items:nth-child(14) {
+  position: absolute;
+  top: 241px;
+  left: 442px;
+  height: 40px;
+  width: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.items:nth-child(15) {
+  position: absolute;
+  top: 240px;
+  left: 549px;
+  height: 40px;
+  width: 99px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.items:nth-child(16) {
+  position: absolute;
+  top: 168px;
+  left: 692px;
+  height: 100px;
+  width: 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  .row {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+  }
+}
+
+.items:nth-child(17) {
+  position: absolute;
+  top: 166px;
+  left: 773px;
+  height: 123px;
+  width: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.items:nth-child(18) {
+  position: absolute;
+  top: 122px;
+  left: 827px;
+  height: 173px;
+  width: 65px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}

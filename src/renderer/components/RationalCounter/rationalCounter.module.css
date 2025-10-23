@@ -1,0 +1,16 @@
+.main {
+  position: relative;
+}
+.measure {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 50px;
+  height: 50%;
+  background-color: red;
+}
+.background {
+  width: 300px;
+  height: 300px;
+}

@@ -1,0 +1,45 @@
+.main {
+  width: 100%;
+  height: 100%;
+
+  position: absolute;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.c {
+  position: absolute;
+  top: calc(50% + (50%) * var(--yAngle));
+  left: calc(50% + (50%) * var(--xAngle));
+
+  transform: translate(-50%, -50%);
+
+  color: lime;
+  font-weight: 100;
+}
+
+.info {
+  position: absolute;
+  width: fit-content;
+  height: fit-content;
+
+  top: 30px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  color: lime;
+
+  img {
+    width: 20px;
+    height: 20px;
+
+    position: relative;
+    transform: translate(-50%, -50%);
+
+    transform: rotate(90deg);
+  }
+}

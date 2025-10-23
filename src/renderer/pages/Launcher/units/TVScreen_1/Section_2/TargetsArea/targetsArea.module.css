@@ -1,0 +1,77 @@
+.main {
+  width: 70%;
+  height: 360px;
+
+  position: absolute;
+}
+
+.container {
+  width: 100%;
+  height: 100%;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: 55px 240px 65px;
+}
+
+.distanceArea {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.bar {
+  position: absolute;
+
+  left: 0%;
+  top: var(--distance);
+  transform: translate(-0%, -50%);
+
+  width: 20px;
+  height: 1px;
+  background-color: lime;
+}
+
+.distanceBar {
+  span {
+    position: absolute;
+    left: -50%;
+    transform: translate(-50%, -50%);
+    color: lime;
+  }
+}
+
+.targetDraw {
+  width: 100%;
+  height: 240px;
+
+  position: relative;
+  /* overflow: hidden; */
+
+  .target {
+    position: absolute;
+    bottom: calc(var(--distance) / 100 * 240px);
+    left: 50%;
+    transform: translate(-50%, 50%);
+    color: lime;
+  }
+
+  .hit_point {
+    width: 25px;
+    bottom: calc(var(--distance) / 100 * 235px);
+  }
+
+  .prediction {
+    position: absolute;
+    width: 20px;
+    bottom: calc(var(--distance) / 100 * 235px);
+    left: 50%;
+
+    height: 1px;
+    background-color: lime;
+    transform: translate(-50%, -50%);
+  }
+
+  .bar {
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+}

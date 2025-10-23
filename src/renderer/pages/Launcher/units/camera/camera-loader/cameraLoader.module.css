@@ -1,0 +1,61 @@
+@font-face {
+  font-family: 'prata';
+  src: url('../../../../../../../assets/fonts/Prata-Regular.ttf');
+}
+
+.main {
+  width: fit-content;
+  height: fit-content;
+}
+
+.stateStyle1 {
+  font-family: MSSerif;
+  background: black;
+  width: 100%;
+  height: 100%;
+  color: white;
+  text-align: left;
+  padding: 50px;
+}
+
+.stateStyle2 {
+  position: absolute;
+  top: 50px;
+  left: 50px;
+  width: 200px;
+  background: #fefefe;
+
+  p {
+    padding: 1px 5px;
+    letter-spacing: 10px;
+    height: 25px;
+    font-family: 'prata';
+    font-size: 18px;
+    color: black;
+    text-align: left;
+  }
+
+  .highlight {
+    color: #fefeea;
+    background: black;
+  }
+}
+
+.loadingElements {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+
+  z-index: 2;
+}
+
+.cameraElements {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}

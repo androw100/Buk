@@ -1,0 +1,18 @@
+{
+  "name": "bck",
+  "version": "4.6.0",
+  "description": "BCK Launcher Simulator",
+  "license": "MIT",
+  "author": {
+    "name": "Hazem Mohamed Azzam",
+    "email": "hazemmohamed9194@gmail.com",
+    "url": "https://github.com/hazemAzzam"
+  },
+  "main": "./dist/main/main.js",
+  "scripts": {
+    "rebuild": "node -r ts-node/register ../../.erb/scripts/electron-rebuild.js",
+    "postinstall": "npm run rebuild && npm run link-modules",
+    "link-modules": "node -r ts-node/register ../../.erb/scripts/link-modules.ts"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,125 @@
+import React, { useContext, useEffect } from 'react';
+import style from '../section_3.module.css';
+import { LauncherContext } from '../../../../../../context/LauncherContext';
+
+export default function Data_5({ setActiveMenu }) {
+  
+
+  return (
+    <div className={style.data}>
+      <table>
+        <tbody>
+          <tr>
+            <td>
+              <pre>1</pre>
+            </td>
+            <td>
+              <pre>{`ЗАПИР\nПОД`}</pre>
+            </td>
+            <td>
+              <pre>{`ОТКЛ\n(вкл)`}</pre>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <pre>4</pre>
+            </td>
+            <td>
+              <pre>{`6мкс`}</pre>
+            </td>
+            <td>
+              <pre>{`ОТКЛ\n(вкл)`}</pre>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <pre>7</pre>
+            </td>
+            <td>
+              <pre>{`16мкс`}</pre>
+            </td>
+            <td>
+              <pre>{`ОТКЛ\n(вкл)`}</pre>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <table>
+        <tbody>
+          <tr>
+            <td>
+              <pre>2</pre>
+            </td>
+            <td>
+              <pre>{`2мкс`}</pre>
+            </td>
+            <td>
+              <pre>{`ОТКЛ\n(вкл)`}</pre>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <pre>5</pre>
+            </td>
+            <td>
+              <pre>{`8мкс`}</pre>
+            </td>
+            <td>
+              <pre>{`ОТКЛ\n(вкл)`}</pre>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <pre>8</pre>
+            </td>
+            <td>
+              <pre></pre>
+            </td>
+            <td>
+              <pre></pre>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <table>
+        <tbody>
+          <tr>
+            <td>
+              <pre>3</pre>
+            </td>
+            <td>
+              <pre>{`4мкс`}</pre>
+            </td>
+            <td>
+              <pre>{`ОТКЛ\n(вкл)`}</pre>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <pre>6</pre>
+            </td>
+            <td>
+              <pre>{`12мкс`}</pre>
+            </td>
+            <td>
+              <pre>{`ОТКЛ\n(вкл)`}</pre>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <pre>9</pre>
+            </td>
+            <td>
+              <pre></pre>
+            </td>
+            <td>
+              <pre></pre>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  );
+}

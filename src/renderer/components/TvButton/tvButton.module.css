@@ -1,0 +1,13 @@
+@keyframes blink {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.animation {
+  animation: blink 50ms linear;
+  animation-iteration-count: 80;
+}
